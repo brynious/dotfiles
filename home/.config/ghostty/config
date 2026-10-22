@@ -8,3 +8,4 @@ font-family = MonoLisa Nerd Font
 font-family = FiraCode Nerd Font
 
 bell = none
+copy-on-select = clipboard
