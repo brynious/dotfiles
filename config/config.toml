@@ -1,0 +1,20 @@
+[tools]
+gh = "latest"
+helix = "latest"
+ripgrep = "latest"
+node = "latest"
+fzf = "latest"
+yazi = "latest"
+"npm:vscode-langservers-extracted" = "latest"     # Helix HTML/CSS/JSON LSP
+"npm:@astrojs/language-server" = "latest"         # Helix Astro LSP
+tokei = "latest"
+bat = "latest"
+
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[dotfiles]
+"~/.config/ghostty/config" = { mode = "track" }
+"~/.config/helix/config.toml" = { mode = "track" }
+"~/.config/mise/config.toml" = { mode = "track" }
+"~/.zshrc" = { mode = "track" }
