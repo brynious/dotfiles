@@ -15,9 +15,6 @@ fpath=($HOME/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 
-# mise
-eval "$(mise activate zsh)"
-
 # Misc exports
 export MY_UID=$(id -u)
 export MY_GID=$(id -g)
