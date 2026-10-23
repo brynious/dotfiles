@@ -9,6 +9,7 @@ yazi = "latest"
 "npm:@astrojs/language-server" = "latest"         # Helix Astro LSP
 tokei = "latest"
 bat = "latest"
+delta = "latest"
 
 [bootstrap.services.mise-history]
 builtin = "history-watch"
