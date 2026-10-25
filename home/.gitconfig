@@ -35,8 +35,8 @@
 [merge]
 	conflictstyle = zdiff3
 
-[rerere]
-	enabled = true
+# [rerere]
+	# enabled = true
 
 [diff]
 	algorithm = histogram
