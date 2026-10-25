@@ -34,7 +34,8 @@
 
 [diff]
 	algorithm = histogram
-	
+	colorMoved = default
+
 [interactive]
 	diffFilter = delta --color-only
 
