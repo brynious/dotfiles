@@ -12,6 +12,9 @@
 	ff = only
 	rebase = true
 
+[fetch]
+	prune = true
+
 [core]
 	pager = delta
 
