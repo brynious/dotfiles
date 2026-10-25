@@ -10,6 +10,7 @@
 
 [pull]
 	ff = only
+	rebase = true
 
 [core]
 	pager = delta
