@@ -32,6 +32,9 @@
 	syntax-theme = Catppuccin Macchiato
     # dark = true      # or light = true, or omit for auto-detection
 
+[merge]
+	conflictstyle = zdiff3
+
 [diff]
 	algorithm = histogram
 	colorMoved = default
