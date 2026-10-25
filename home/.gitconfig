@@ -22,5 +22,14 @@
 	ff = only
 [alias]
 	recent = !git for-each-ref --sort=committerdate --format='%(committerdate:relative) %(refname:short)' refs/heads/ | tail -10
+	lg = log --oneline --graph --decorate --all -20
+	uncommit = reset --soft HEAD~1
+	amend = commit --amend --no-edit
+	wip = !git add -A && git commit -m 'wip'
+	pr = !gh pr create
+	prs = !gh pr list
+	co = checkout
+	sw = switch
+	sync = !git fetch origin && git rebase origin/main
 [diff]
 	algorithm = histogram
