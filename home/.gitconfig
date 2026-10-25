@@ -23,6 +23,7 @@
 
 [core]
 	pager = delta
+	fsmonitor = true
 
 [delta]
 	side-by-side = true
