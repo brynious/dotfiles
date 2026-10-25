@@ -43,7 +43,7 @@
 	# enabled = true
 
 # [rebase]
-	# autosquash = true
+	# autosquash = true # so I can `git commit --fixup` freely and never have to stash manually before pulling.
 	# autostash = true
 
 [interactive]
