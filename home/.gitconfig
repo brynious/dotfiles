@@ -42,9 +42,9 @@
 # [rerere]
 	# enabled = true
 
-[rebase]
-	autosquash = true
-	autostash = true
+# [rebase]
+	# autosquash = true
+	# autostash = true
 
 [interactive]
 	diffFilter = delta --color-only
