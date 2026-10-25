@@ -15,6 +15,9 @@
 [fetch]
 	prune = true
 
+[commit]
+	gpgsign = true
+
 [core]
 	pager = delta
 
