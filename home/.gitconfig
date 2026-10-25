@@ -32,6 +32,9 @@
 	syntax-theme = Catppuccin Macchiato
     # dark = true      # or light = true, or omit for auto-detection
 
+[diff]
+	algorithm = histogram
+	
 [interactive]
 	diffFilter = delta --color-only
 
@@ -60,6 +63,3 @@
 	sw = switch
 	sync = !git fetch origin && git rebase origin/main
 
-[diff]
-	algorithm = histogram
-	
