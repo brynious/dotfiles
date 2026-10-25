@@ -18,6 +18,9 @@
 [commit]
 	gpgsign = true
 
+[gpg]
+	format = ssh
+
 [core]
 	pager = delta
 
