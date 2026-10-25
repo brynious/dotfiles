@@ -10,6 +10,13 @@ ZSH_THEME="robbyrussell"
 plugins=(git)
 source $ZSH/oh-my-zsh.sh
 
+# --- Functions ---
+mkcd () { mkdir -p "$1" && cd "$1"; }
+cdl () { cd "$1" && ls -la; }
+most_used () {
+  history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
+}
+
 # Docker CLI completions
 fpath=($HOME/.docker/completions $fpath)
 autoload -Uz compinit
