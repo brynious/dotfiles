@@ -8,6 +8,9 @@
 	default = current
 	autoSetupRemote = true
 
+[pull]
+	ff = only
+
 [core]
 	pager = delta
 
@@ -31,9 +34,6 @@
 
 [color]
 	ui = auto
-
-[pull]
-	ff = only
 
 [alias]
 	recent = !git for-each-ref --sort=committerdate --format='%(committerdate:relative) %(refname:short)' refs/heads/ | tail -10
