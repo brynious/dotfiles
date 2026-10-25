@@ -1,6 +1,13 @@
 [include]
 	path = ~/.gitconfig.local
 
+[init]
+	defaultBranch = main
+
+[push]
+	default = current
+	autoSetupRemote = true
+
 [core]
 	pager = delta
 
@@ -21,9 +28,6 @@
 [user]
 	name = bryn mcivor
 	email = brynious@users.noreply.github.com
-
-[init]
-	defaultBranch = main
 
 [color]
 	ui = auto
