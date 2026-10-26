@@ -36,7 +36,8 @@ function y() {
 	command rm -f -- "$tmp"
 }
 
+eval "$(mise activate zsh)"
+
 # fzf key bindings and fuzzy completion
 source <(fzf --zsh)
 
-eval "$(mise activate zsh)"
