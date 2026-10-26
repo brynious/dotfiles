@@ -40,4 +40,3 @@ eval "$(mise activate zsh)"
 
 # fzf key bindings and fuzzy completion
 source <(fzf --zsh)
-
