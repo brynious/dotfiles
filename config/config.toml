@@ -18,5 +18,6 @@ builtin = "history-watch"
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
+"~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
