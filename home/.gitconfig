@@ -58,6 +58,7 @@
 [user]
 	name = bryn mcivor
 	email = brynious@users.noreply.github.com
+	signingkey = /Users/bryn/.ssh/id_ed25519.pub
 
 [color]
 	ui = auto
