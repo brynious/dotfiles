@@ -38,5 +38,8 @@ function y() {
 
 eval "$(mise activate zsh)"
 
+export GPG_TTY=$(tty)
+gpg-connect-agent updatestartuptty /bye >/dev/null
+
 # fzf key bindings and fuzzy completion
 source <(fzf --zsh)
