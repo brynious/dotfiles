@@ -17,10 +17,6 @@
 
 [commit]
 	gpgsign = true
-
-[gpg]
-	format = ssh
-
 [core]
 	pager = delta
 	fsmonitor = true
@@ -58,7 +54,7 @@
 [user]
 	name = bryn mcivor
 	email = brynious@users.noreply.github.com
-	signingkey = /Users/bryn/.ssh/id_ed25519.pub
+	signingkey = 3AA5C34371567BD2
 
 [color]
 	ui = auto
@@ -75,3 +71,7 @@
 	sw = switch
 	sync = !git fetch origin && git rebase origin/main
 
+[tag]
+	gpgsign = true
+[gpg]
+	program = /opt/homebrew/bin/gpg
