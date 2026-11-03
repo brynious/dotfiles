@@ -17,6 +17,12 @@ delta = "latest"
 [bootstrap.services.mise-history]
 builtin = "history-watch"
 
+[bootstrap.packages]
+"brew:fish" = "latest"
+
+[bootstrap.user]
+login_shell = "fish"
+
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
