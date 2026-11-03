@@ -23,7 +23,6 @@ tokei = "latest"
 bat = "latest"
 delta = "latest"
 
-
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
