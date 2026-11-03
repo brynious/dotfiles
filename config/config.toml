@@ -1,4 +1,4 @@
-[bootstrap.mise_shell_activation]
+[bootstrap.mise_shell_activate]
 fish = "auto"
 
 [tools]
