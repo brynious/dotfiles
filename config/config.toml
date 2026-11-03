@@ -24,6 +24,7 @@ bat = "latest"
 delta = "latest"
 
 [dotfiles]
+"~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }

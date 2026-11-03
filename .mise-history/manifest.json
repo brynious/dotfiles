@@ -8,6 +8,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/fish/config.fish",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/ghostty/config",
       "autosave": true,
       "encrypt": false,
@@ -41,6 +47,7 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
-    "home/.config": 448
+    "home/.config": 448,
+    "home/.config/fish": 448
   }
 }
