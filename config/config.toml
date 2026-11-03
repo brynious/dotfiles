@@ -1,6 +1,15 @@
 [bootstrap.mise_shell_activate]
 fish = "auto"
 
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[bootstrap.packages]
+"brew:fish" = "latest"
+
+[bootstrap.user]
+login_shell = "fish"
+
 [tools]
 gh = "latest"
 helix = "latest"
@@ -14,14 +23,6 @@ tokei = "latest"
 bat = "latest"
 delta = "latest"
 
-[bootstrap.services.mise-history]
-builtin = "history-watch"
-
-[bootstrap.packages]
-"brew:fish" = "latest"
-
-[bootstrap.user]
-login_shell = "fish"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
