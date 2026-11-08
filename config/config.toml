@@ -24,10 +24,10 @@ bat = "latest"
 delta = "latest"
 
 [dotfiles]
+"~/.config/mise/config.toml" = { mode = "track" }
 "~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
-"~/.config/mise/config.toml" = { mode = "track" }
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
