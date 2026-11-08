@@ -6,7 +6,7 @@ builtin = "history-watch"
 
 [bootstrap.packages]
 "brew:fish" = "latest"
-"brew-cask:zsh-syntax-highlighting" = "latest"
+"brew:zsh-syntax-highlighting" = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
