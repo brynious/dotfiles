@@ -10,6 +10,9 @@ builtin = "history-watch"
 [bootstrap.user]
 login_shell = "zsh"
 
+[bootstrap.repos]
+"~/.zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git" }
+
 [tools]
 gh = "latest"
 helix = "latest"
