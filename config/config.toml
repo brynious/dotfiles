@@ -1,5 +1,5 @@
 [bootstrap.mise_shell_activate]
-fish = "auto"
+fish = "zsh"
 
 [bootstrap.services.mise-history]
 builtin = "history-watch"
