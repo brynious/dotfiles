@@ -31,3 +31,6 @@ delta = "latest"
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
+
+[settings.self_update]
+auto = true
