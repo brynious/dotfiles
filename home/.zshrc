@@ -10,3 +10,4 @@ source <(fzf --zsh)
 # export FZF_ALT_C_COMMAND='fd --type d --hidden --exclude .git'
 autoload -U compinit; compinit
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
