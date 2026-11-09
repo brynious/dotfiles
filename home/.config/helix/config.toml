@@ -6,8 +6,6 @@ bufferline = "always"
 auto-pairs = false
 
 [keys.normal]
-# Not a fan of comment line being <C-c>.
-"#" = "toggle_comments"
 J = "goto_previous_buffer"
 K = "goto_next_buffer"
 C-h = "jump_view_left"
@@ -30,7 +28,6 @@ A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
 
 [keys.select]
-"#" = "toggle_comments"
 A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
 
