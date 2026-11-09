@@ -43,6 +43,6 @@ e = [
   ":redraw",
 ]
 
-# [keys.insert]
-# "A-minus" = ":insert-output-printf '–'"
-# "A-_" = ":insert-output-printf '—'"
+[keys.insert]
+"A-minus" = ":insert-output-printf '–'"
+"A-_" = ":insert-output-printf '—'"
