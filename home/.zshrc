@@ -2,6 +2,13 @@ echo "Bryn. You are confident. You are loved. You will be heard."
 
 eval "$(~/.local/bin/mise activate zsh)"
 
+# --- Functions ---
+mkcd () { mkdir -p "$1" && cd "$1"; }
+cdl () { cd "$1" && ls -la; }
+most_used () {
+  history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
+}
+
 source /opt/homebrew/opt/spaceship/spaceship.zsh
 
 source <(fzf --zsh)
