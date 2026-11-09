@@ -31,8 +31,8 @@ A-k = '@X"zdk"zP' # Move line down
 
 [keys.select]
 "#" = "toggle_comments"
-A-j = '@X"zd"zp'
-A-k = '@X"zdk"zP'
+A-j = '@X"zd"zp' # Move line up
+A-k = '@X"zdk"zP' # Move line down
 
 [keys.normal.space]
 e = [
