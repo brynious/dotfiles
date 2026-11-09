@@ -3,6 +3,7 @@ theme = "catppuccin_mocha"
 [editor]
 default-yank-register = "+"
 bufferline = "always"
+auto-pairs = false
 
 [keys.normal]
 # Not a fan of comment line being <C-c>.
