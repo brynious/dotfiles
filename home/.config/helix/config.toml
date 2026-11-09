@@ -47,4 +47,4 @@ e = [
 # "A-minus" = ":insert-output printf '–'"
 # "A-_" = ":insert-output printf '—'"
 "A-minus" = "@–"
-"A-_" = "@–"
+"A-_" = "@—"
