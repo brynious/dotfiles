@@ -15,11 +15,17 @@ source /opt/homebrew/opt/spaceship/spaceship.zsh
 export FZF_DEFAULT_OPTS='--height 40% --popup bottom,40% --layout reverse --border top'
 source <(fzf --zsh)
 
+# completion
+autoload -U compinit; compinit
+
 # export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
 # export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 # export FZF_ALT_C_COMMAND='fd --type d --hidden --exclude .git'
-autoload -U compinit; compinit
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
+zstyle ':completion:*' menu no
+zstyle ':completion:*:descriptions' format '[%d]'
+zstyle ':fzf-tab:*' fzf-command ftb-tmux-popup
+zstyle ':fzf-tab:*' popup-min-size 80 12
 
 # must be last
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
