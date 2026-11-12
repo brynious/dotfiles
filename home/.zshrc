@@ -4,6 +4,12 @@ echo "Bryn. You are confident. You are loved. You will be heard."
 # mise
 eval "$(~/.local/bin/mise activate zsh)"
 
+# edit current command in default editor
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^x^e' edit-command-line
+bindkey '^xe' edit-command-line
+
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
 cdl () { cd "$1" && ls -la; }
