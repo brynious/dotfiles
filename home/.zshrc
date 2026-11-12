@@ -23,5 +23,6 @@ source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 # must be last
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
+# man page formatting
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
