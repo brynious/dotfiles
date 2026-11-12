@@ -1,7 +1,6 @@
 theme = "catppuccin_mocha"
 
 [editor]
-default-yank-register = "+"
 bufferline = "always"
 auto-pairs = false
 
