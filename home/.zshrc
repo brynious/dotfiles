@@ -1,8 +1,10 @@
+# must be first line
 echo "Bryn. You are confident. You are loved. You will be heard."
 
+# mise
 eval "$(~/.local/bin/mise activate zsh)"
 
-# --- Functions ---
+# functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
 cdl () { cd "$1" && ls -la; }
 most_used () {
@@ -16,9 +18,6 @@ source <(fzf --zsh)
 # completion
 autoload -U compinit; compinit
 
-# export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
-# export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
-# export FZF_ALT_C_COMMAND='fd --type d --hidden --exclude .git'
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # must be last
