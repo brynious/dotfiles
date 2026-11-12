@@ -8,3 +8,4 @@ font-family = MonoLisaCode Trial
 font-family = FiraCode Nerd Font
 
 copy-on-select = clipboard
+cursor-style-blink = false
