@@ -33,7 +33,7 @@ source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
 
-# spaceship prompt
+# spaceship
 export SPACESHIP_PROMPT_ORDER=(
   dir
   git
