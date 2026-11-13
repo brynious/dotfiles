@@ -18,7 +18,7 @@ most_used () {
 }
 
 source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
-source /opt/homebrew/opt/spaceship/spaceship.zsh
+# source /opt/homebrew/opt/spaceship/spaceship.zsh
 
 source <(fzf --zsh)
 
