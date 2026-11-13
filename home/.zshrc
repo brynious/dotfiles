@@ -23,7 +23,8 @@ source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
 source <(fzf --zsh)
 
 # completion
-autoload -U compinit; compinit
+autoload -Uz compinit
+compinit -C
 
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
