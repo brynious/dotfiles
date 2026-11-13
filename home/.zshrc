@@ -17,6 +17,7 @@ most_used () {
   history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
 }
 
+source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
 source /opt/homebrew/opt/spaceship/spaceship.zsh
 
 source <(fzf --zsh)
