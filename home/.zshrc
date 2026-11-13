@@ -10,6 +10,8 @@ zle -N edit-command-line
 bindkey '^x^e' edit-command-line
 bindkey '^xe' edit-command-line
 
+export EDITOR="hx"
+
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
 cdl () { cd "$1" && ls -la; }
@@ -18,7 +20,6 @@ most_used () {
 }
 
 source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
-# source /opt/homebrew/opt/spaceship/spaceship.zsh
 
 source <(fzf --zsh)
 
