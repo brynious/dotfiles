@@ -28,8 +28,6 @@ most_used () {
   history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
 }
 
-source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
-
 source <(fzf --zsh)
 
 # zsh tab-completion
@@ -59,6 +57,7 @@ export SPACESHIP_CHAR_SUFFIX=""
 export SPACESHIP_DIR_TRUNC=3
 export SPACESHIP_GIT_STATUS_STASHED=""
 export SPACESHIP_EXEC_TIME_ELAPSED=3
+source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
 
 # must be last
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
