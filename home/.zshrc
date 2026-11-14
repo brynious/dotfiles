@@ -23,7 +23,7 @@ source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
 
 source <(fzf --zsh)
 
-# completion
+# zsh tab-completion
 autoload -Uz compinit
 compinit -C
 
