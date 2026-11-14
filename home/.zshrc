@@ -36,7 +36,6 @@ compinit -C
 
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
-
 # spaceship
 export SPACESHIP_PROMPT_ORDER=(
   dir
