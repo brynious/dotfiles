@@ -29,9 +29,6 @@ compinit -C
 
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
-# must be last
-source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
 # man page formatting
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
@@ -56,3 +53,6 @@ export SPACESHIP_CHAR_SUFFIX=""
 export SPACESHIP_DIR_TRUNC=3
 export SPACESHIP_GIT_STATUS_STASHED=""
 export SPACESHIP_EXEC_TIME_ELAPSED=3
+
+# must be last
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
