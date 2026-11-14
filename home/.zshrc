@@ -28,12 +28,11 @@ most_used () {
   history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
 }
 
-source <(fzf --zsh)
-
 # zsh tab-completion
 autoload -Uz compinit
 compinit -C
 
+source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # spaceship
