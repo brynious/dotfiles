@@ -1,6 +1,13 @@
 # must be first line
 echo "Bryn. You are confident. You are loved. You will be heard."
 
+# history
+HISTFILE=~/.zsh_history
+HISTSIZE=50000
+SAVEHIST=50000
+setopt SHARE_HISTORY      # share history across open shells
+setopt HIST_IGNORE_SPACE  # commands starting with a space are not saved
+
 # mise
 eval "$(~/.local/bin/mise activate zsh)"
 
