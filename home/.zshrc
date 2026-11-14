@@ -49,4 +49,4 @@ export SPACESHIP_CHAR_SUFFIX=""
 export SPACESHIP_DIR_TRUNC=3
 export SPACESHIP_GIT_STATUS_STASHED=""
 export SPACESHIP_EXEC_TIME_ELAPSED=3
-source "$(brew --prefix)/opt/spaceship/spaceship.zsh" 2>/dev/null
+source "/opt/homebrew/opt/spaceship/spaceship.zsh" 2>/dev/null
