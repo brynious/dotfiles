@@ -42,19 +42,7 @@ source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # spaceship
 export SPACESHIP_PROMPT_ORDER=(
-  dir
-  git
-  ruby
-  golang
-  rust
-  node
-  java
-  docker
-  venv
-  exec_time
-  line_sep
-  jobs
-  char
+  dir git ruby golang rust node java docker venv exec_time line_sep jobs char
 )
 export SPACESHIP_CHAR_SUFFIX=""
 export SPACESHIP_DIR_TRUNC=3
