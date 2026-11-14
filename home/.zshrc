@@ -18,6 +18,8 @@ bindkey '^x^e' edit-command-line
 bindkey '^xe' edit-command-line
 
 export EDITOR="hx"
+export MANPAGER="sh -c 'col -bx | bat -l man -p'"
+export MANROFFOPT="-c"
 
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
@@ -36,9 +38,6 @@ compinit -C
 
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
-# man page formatting
-export MANPAGER="sh -c 'col -bx | bat -l man -p'"
-export MANROFFOPT="-c"
 
 # spaceship
 export SPACESHIP_PROMPT_ORDER=(
