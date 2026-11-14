@@ -27,6 +27,7 @@ tokei = "latest"
 bat = "latest"
 delta = "latest"
 lazygit = "latest"
+harper-ls = "latest"
 
 [dotfiles]
 "~/.config/fish/config.fish" = { mode = "track" }
