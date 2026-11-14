@@ -8,18 +8,18 @@ SAVEHIST=50000
 setopt SHARE_HISTORY      # share history across open shells
 setopt HIST_IGNORE_SPACE  # commands starting with a space are not saved
 
-# mise
-eval "$(~/.local/bin/mise activate zsh)"
-
 # edit current command in default editor
 autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey '^x^e' edit-command-line
 bindkey '^xe' edit-command-line
 
+# environment
 export EDITOR="hx"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
+
+eval "$(~/.local/bin/mise activate zsh)"
 
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
