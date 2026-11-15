@@ -42,3 +42,7 @@ A-k = '@X"zdk"zP' # Move line down
 [keys.insert]
 "A-minus" = "@–"
 "A-_" = "@—"
+
+[language-server.harper-ls]
+command = "harper-ls"
+args = ["--stdio"]
