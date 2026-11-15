@@ -33,6 +33,7 @@ harper-ls = "latest"
 "~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
+"~/.config/helix/languages.toml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }

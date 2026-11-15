@@ -1,0 +1,21 @@
+[language-server.harper-ls.config.harper-ls]
+command = "harper-ls"
+args = ["--stdio"]
+dialect = "British"
+
+[[language]]
+name = "astro"
+auto-format = true
+language-servers = ["astro-ls"]
+scope = "source.astro"
+injection-regex = "astro"
+file-types = ["astro"]
+roots = ["package.json", "astro.config.mjs"]
+formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
+
+[[language]]
+name = "markdown"
+comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
+soft-wrap.enable = true
+language-servers = ["marksman", "markdown-oxide", "harper-ls"]

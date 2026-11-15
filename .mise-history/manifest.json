@@ -26,6 +26,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/helix/languages.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.dprint.json",
       "autosave": true,
       "encrypt": false,
