@@ -46,3 +46,18 @@ export SPACESHIP_DIR_TRUNC=3
 export SPACESHIP_GIT_STATUS_STASHED=""
 export SPACESHIP_EXEC_TIME_ELAPSED=3
 source "/opt/homebrew/opt/spaceship/spaceship.zsh" 2>/dev/null
+# OSC 133 semantic prompt marks, used by tmux previous/next-prompt
+# (copy mode C-p / C-n). A = prompt start, C = command output start.
+# spaceship::prompt is wrapped so the A mark is re-emitted on every redraw;
+# spaceship's async reset-prompt clears the line and erases a mark printed once in precmd.
+# Must be after spaceship.zsh sourced.
+autoload -Uz add-zsh-hook
+_osc133_prompt_start() { print -n '\e]133;A\e\\' }   # before prompt is drawn
+_osc133_output_start() { print -n '\e]133;C\e\\' }   # after Enter, before output
+add-zsh-hook precmd  _osc133_prompt_start
+add-zsh-hook preexec _osc133_output_start
+functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
+spaceship::prompt() {
+  print -rn -- $'%{\e]133;A\e\\%}'
+  _spaceship_prompt_orig "$@"
+}
