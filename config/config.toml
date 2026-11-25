@@ -5,7 +5,6 @@ fish = "zsh"
 builtin = "history-watch"
 
 [bootstrap.packages]
-"brew:fish" = "latest"
 "brew:zsh-syntax-highlighting" = "latest"
 
 [bootstrap.user]
@@ -29,7 +28,6 @@ delta = "latest"
 lazygit = "latest"
 
 [dotfiles]
-"~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/ghostty/config" = { mode = "track" }
 "~/.config/helix/config.toml" = { mode = "track" }
 "~/.config/helix/languages.toml" = { mode = "track" }
