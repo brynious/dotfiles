@@ -19,6 +19,8 @@ export EDITOR="hx"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
 
+eval "$(~/.local/bin/mise activate zsh)"
+
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
 cdl () { cd "$1" && ls -la; }
