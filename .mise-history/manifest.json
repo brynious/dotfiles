@@ -48,11 +48,19 @@
       "autosave": true,
       "encrypt": false,
       "variants": []
+    },
+    {
+      "path": "home/Library/Application Support/lazygit/config.yml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
     }
   ],
   "exclude": [],
   "recipients": [],
   "permissions": {
-    "home/.config": 448
+    "home/.config": 448,
+    "home/Library": 448,
+    "home/Library/Application Support": 448
   }
 }
