@@ -15,6 +15,7 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 soft-wrap.enable = true
 language-servers = ["marksman", "markdown-oxide", "harper-ls"]
 indent = { tab-width = 2, unit = "\t" }
+auto-format = true
 
 [language-server.harper-ls.config.harper-ls]
 command = "harper-ls"
