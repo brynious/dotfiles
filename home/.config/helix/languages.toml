@@ -12,9 +12,9 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
 name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
 soft-wrap.enable = true
-formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 language-servers = ["marksman", "markdown-oxide", "harper-ls"]
 indent = { tab-width = 2, unit = "\t" }
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 auto-format = true
 
 [language-server.harper-ls.config.harper-ls]
