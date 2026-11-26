@@ -13,4 +13,5 @@ font-family = FiraCode Nerd Font
 copy-on-select = clipboard
 cursor-style = block
 
-theme = Dark+
+# theme = Dark+
+theme = Catppuccin Mocha
