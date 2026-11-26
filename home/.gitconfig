@@ -43,9 +43,9 @@
     line-numbers-right-format = "{np:>4} │ "
     # file / hunk headers
     file-style = bold "#cccccc"
-    file-decoration-style = none
-    hunk-header-style = file line-number syntax
-    hunk-header-decoration-style = none
+    file-decoration-style = "#6e7681" ul
+	hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#6e7681" ul
 
 [diff]
 	algorithm = histogram
