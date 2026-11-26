@@ -4,9 +4,6 @@ theme = "catppuccin_mocha"
 bufferline = "always"
 auto-pairs = false
 
-# [editor.smart-tab]
-# enable = false
-
 [keys.normal]
 J = "goto_previous_buffer"
 K = "goto_next_buffer"
@@ -45,4 +42,3 @@ A-k = '@X"zdk"zP' # Move line down
 [keys.insert]
 "A-minus" = "@–"
 "A-_" = "@—"
-tab = "insert_tab"
