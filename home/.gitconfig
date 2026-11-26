@@ -22,12 +22,32 @@
 	fsmonitor = true
 
 [delta]
-	syntax-theme = Visual Studio Dark+
+	true-color = always
 	navigate = true  # use n and N to move between diff sections
-	side-by-side = true
 	line-numbers = true
-	syntax-theme = Catppuccin Macchiato
+	# side-by-side = true
+	# syntax-theme = Catppuccin Macchiato
 	# dark = true      # or light = true, or omit for auto-detection
+	syntax-theme = Visual Studio Dark+
+    # line backgrounds (20% overlay)
+    minus-style = syntax "#4b1818"
+    plus-style  = syntax "#373d29"
+    # changed-word backgrounds (overlay stacked twice)
+    minus-emph-style = syntax "#6f1313"
+    plus-emph-style  = syntax "#4b5632"
+    # gutter
+    line-numbers-minus-style = "#f14c4c"
+    line-numbers-plus-style  = "#89d185"
+    line-numbers-zero-style  = "#6e7681"
+    line-numbers-left-format  = "{nm:>4} "
+    line-numbers-right-format = "{np:>4} │ "
+    # file / hunk headers
+    file-style = bold "#cccccc"
+    file-decoration-style = "#3c3c3c" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#3c3c3c" box
+
+	
 
 [diff]
 	algorithm = histogram
