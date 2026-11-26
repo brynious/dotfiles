@@ -11,8 +11,8 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
 [[language]]
 name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
-formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 soft-wrap.enable = true
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 language-servers = ["marksman", "markdown-oxide", "harper-ls"]
 indent = { tab-width = 2, unit = "\t" }
 auto-format = true
