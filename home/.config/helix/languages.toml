@@ -15,7 +15,7 @@ soft-wrap.enable = true
 language-servers = [
   "markdown-oxide",
   { name = "marksman", except-features = ["workspace-command"] },
-  { name = "harper-ls", except-features = ["workspace-command" }
+  { name = "harper-ls", except-features = ["workspace-command"] }
 ]
 indent = { tab-width = 3, unit = "\t" }
 formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
