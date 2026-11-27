@@ -1,6 +1,15 @@
 # must be first line
 echo "Bryn. You are confident. You are loved. You will be heard."
 
+# yazi
+function y() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
+}
+
 # history
 HISTFILE=~/.zsh_history
 HISTSIZE=50000
