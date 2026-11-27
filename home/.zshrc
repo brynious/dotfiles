@@ -1,7 +1,7 @@
 # must be first line
 echo "Bryn. You are confident. You are loved. You will be heard."
 
-# yazi
+# yazi — alias to 'y' & exiting w/ 'q' changes directory
 function y() {
 	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
 	command yazi "$@" --cwd-file="$tmp"
@@ -34,7 +34,7 @@ eval "$(~/.local/bin/mise activate zsh)"
 mkcd () { mkdir -p "$1" && cd "$1"; }
 cdl () { cd "$1" && ls -la; }
 most_used () {
-  fc -ln 1 | awk '{a[$1]++} END {for (i in a) print a[i], i}' | sort -rn | head
+	fc -ln 1 | awk '{a[$1]++} END {for (i in a) print a[i], i}' | sort -rn | head
 }
 
 # zsh tab-completion
