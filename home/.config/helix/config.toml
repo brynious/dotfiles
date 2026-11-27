@@ -26,10 +26,6 @@ C-r = [
 A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
 
-[keys.select]
-A-j = '@X"zd"zp' # Move line up
-A-k = '@X"zdk"zP' # Move line down
-
 # [keys.normal.space]
 # e = [
 #   ":sh rm -f /tmp/unique-file-h21a434",
@@ -38,6 +34,11 @@ A-k = '@X"zdk"zP' # Move line down
 #   ":open %sh{cat /tmp/unique-file-h21a434}",
 #   ":redraw",
 # ]
+
+[keys.select]
+A-j = '@X"zd"zp' # Move line up
+A-k = '@X"zdk"zP' # Move line down
+
 
 [keys.insert]
 "A-minus" = "@–"
