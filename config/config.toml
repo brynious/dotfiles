@@ -20,7 +20,6 @@ ripgrep = "latest"
 node = "latest"
 fzf = "latest"
 yazi = "latest"
-"npm:vscode-langservers-extracted" = "latest"     # Helix HTML/CSS/JSON LSP
 tokei = "latest"
 bat = "latest"
 delta = "latest"
