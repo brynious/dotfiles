@@ -13,7 +13,7 @@ name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
 soft-wrap.enable = true
 language-servers = [ "markdown-oxide", "marksman", "harper-ls" ]
-indent = { tab-width = 3, unit = "\t" }
+indent = { tab-width = 4, unit = "\t" }
 formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 # auto-format = true
 auto-format = false
