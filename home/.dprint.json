@@ -1,28 +1,24 @@
 {
-  "typescript": {
-  },
-  "json": {
-  },
+  "typescript": {},
+  "json": {},
   "markdown": {
+    "list.indentKind": "commonMark"
   },
-  "toml": {
-  },
-  "dockerfile": {
-  },
-  "malva": {
-  },
-  "markup": {
-  },
-  "yaml": {
-  },
-  "sql": {
-  },
+  "toml": {},
+  "dockerfile": {},
+  "malva": {},
+  "markup": {},
+  "yaml": {},
+  "sql": {},
   "exec": {
     "cwd": "${configDir}",
     "commands": [
       {
         "command": "shfmt",
-        "exts": ["sh", "bash"]
+        "exts": [
+          "sh",
+          "bash"
+        ]
       }
     ]
   },
