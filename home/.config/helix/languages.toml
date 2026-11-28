@@ -26,3 +26,6 @@ auto-format = false
 command = "harper-ls"
 args = ["--stdio"]
 dialect = "British"
+
+[language-server.harper-ls.config.harper-ls.linters]
+ExpandConfiguration = false
