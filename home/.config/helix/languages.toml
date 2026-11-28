@@ -15,7 +15,6 @@ comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
 language-servers = [ "markdown-oxide", "marksman", "harper-ls" ]
 indent = { tab-width = 4, unit = "\t" }
 formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
-# auto-format = true
 auto-format = false
 
 [[language]]
