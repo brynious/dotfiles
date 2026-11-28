@@ -30,4 +30,4 @@ dialect = "British"
 [language-server.harper-ls.config.harper-ls.linters]
 ExpandConfiguration = false
 Spaces = false
-NoFrenchSpaces = false
+# NoFrenchSpaces = false
