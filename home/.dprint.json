@@ -1,9 +1,7 @@
 {
   "typescript": {},
   "json": {},
-  "markdown": {
-    "list.indentKind": "commonMark"
-  },
+  "markdown": {},
   "toml": {},
   "dockerfile": {},
   "malva": {},
