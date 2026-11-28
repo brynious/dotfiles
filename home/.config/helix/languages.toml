@@ -28,4 +28,4 @@ args = ["--stdio"]
 dialect = "British"
 
 [language-server.harper-ls.config.harper-ls.linters]
-ExpandConfiguration = false
+# ExpandConfiguration = false
