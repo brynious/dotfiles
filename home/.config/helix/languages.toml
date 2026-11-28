@@ -20,7 +20,7 @@ auto-format = false
 
 [[language]]
 name = "toml"
-formatter = { command = "dprint", args = ["fmt", "stdin", "toml"] }
+formatter = { command = "dprint", args = ["fmt", "--stdin", "toml"] }
 
 [language-server.harper-ls.config.harper-ls]
 command = "harper-ls"
