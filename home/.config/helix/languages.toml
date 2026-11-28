@@ -18,6 +18,10 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 # auto-format = true
 auto-format = false
 
+[[language]]
+name = "toml"
+formatter = { command = "dprint", args = ["fmt", "stdin", "toml"] }
+
 [language-server.harper-ls.config.harper-ls]
 command = "harper-ls"
 args = ["--stdio"]
