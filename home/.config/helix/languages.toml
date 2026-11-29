@@ -20,7 +20,7 @@ auto-format = false
 
 [[language]]
 name = "rust"
-indent = { tab_width = 2, unit = "\t" }
+indent = { tab-width = 2, unit = "\t" }
 
 [[language]]
 name = "toml"
