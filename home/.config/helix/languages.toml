@@ -11,12 +11,12 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
 [[language]]
 name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
-soft-wrap.enable = true
+text-width = 80
+soft-wrap.wrap-at-text-width = true
 language-servers = [ "markdown-oxide", "marksman", "harper-ls" ]
 indent = { tab-width = 4, unit = "\t" }
 formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
 auto-format = false
-width = 80
 
 [[language]]
 name = "toml"
