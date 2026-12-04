@@ -79,6 +79,11 @@
 [color]
 	ui = auto
 
+[tag]
+	gpgsign = true
+[gpg]
+	program = /opt/homebrew/bin/gpg
+
 [alias]
 	recent = !git for-each-ref --sort=committerdate --format='%(committerdate:relative) %(refname:short)' refs/heads/ | tail -10
 	lg = log --oneline --graph --decorate --all -20
@@ -91,7 +96,3 @@
 	sw = switch
 	sync = !git fetch origin && git rebase origin/main
 
-[tag]
-	gpgsign = true
-[gpg]
-	program = /opt/homebrew/bin/gpg
