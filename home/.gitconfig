@@ -1,22 +1,28 @@
 [include]
 	path = ~/.gitconfig.local
 
+[user]
+	name = bryn mcivor
+	email = 24630513+brynious@users.noreply.github.com
+	signingkey = B53C455B421C2A5C
+
 [init]
 	defaultBranch = main
 
-[push]
-	default = current
-	autoSetupRemote = true
+[fetch]
+	prune = true
 
 [pull]
 	ff = only
 	rebase = true
 
-[fetch]
-	prune = true
+[push]
+	default = current
+	autoSetupRemote = true
 
 [commit]
 	gpgsign = true
+
 [core]
 	pager = delta
 	fsmonitor = true
@@ -69,11 +75,6 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
-
-[user]
-	name = bryn mcivor
-	email = 24630513+brynious@users.noreply.github.com
-	signingkey = B53C455B421C2A5C
 
 [color]
 	ui = auto
