@@ -24,6 +24,7 @@ tokei = "latest"
 bat = "latest"
 delta = "latest"
 lazygit = "latest"
+yq = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
