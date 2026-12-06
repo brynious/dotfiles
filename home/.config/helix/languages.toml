@@ -9,6 +9,10 @@ roots = ["package.json", "astro.config.mjs"]
 formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
 
 [[language]]
+name = "json"
+formatter = { command = "dprint" }
+
+[[language]]
 name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
 text-width = 80
