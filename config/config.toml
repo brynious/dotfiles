@@ -26,6 +26,7 @@ delta = "latest"
 lazygit = "latest"
 yq = "latest"
 jq = "latest"
+starship = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
