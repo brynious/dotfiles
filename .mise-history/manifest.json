@@ -59,8 +59,6 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
-    "home/.config": 448,
-    "home/Library": 448,
-    "home/Library/Application Support": 448
+    "home/.zshrc": 436
   }
 }
