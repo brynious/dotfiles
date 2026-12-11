@@ -6,6 +6,7 @@ builtin = "history-watch"
 
 [bootstrap.packages]
 "brew:zsh-syntax-highlighting" = "latest"
+"brew:spaceship" = "latest"
 "apt:zsh" = "latest"
 
 [bootstrap.user]
