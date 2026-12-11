@@ -1,0 +1,36 @@
+[[language]]
+name = "astro"
+auto-format = true
+language-servers = ["astro-ls"]
+scope = "source.astro"
+injection-regex = "astro"
+file-types = ["astro"]
+roots = ["package.json", "astro.config.mjs"]
+formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
+
+[[language]]
+name = "json"
+formatter = { command = "dprint" }
+
+[[language]]
+name = "markdown"
+comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
+text-width = 80
+soft-wrap = { enable = true, wrap-at-text-width = true }
+language-servers = [ "markdown-oxide", "marksman", "harper-ls" ]
+indent = { tab-width = 4, unit = "\t" }
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
+auto-format = false
+
+[[language]]
+name = "toml"
+formatter = { command = "dprint", args = ["fmt", "--stdin", "toml"] }
+
+[language-server.harper-ls.config.harper-ls]
+command = "harper-ls"
+args = ["--stdio"]
+dialect = "British"
+
+[language-server.harper-ls.config.harper-ls.linters]
+ExpandConfiguration = false
+Spaces = false

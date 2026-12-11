@@ -1,0 +1,99 @@
+[include]
+	path = ~/.gitconfig.local
+
+[user]
+	name = bryn mcivor
+	email = 24630513+brynious@users.noreply.github.com
+	signingkey = B53C455B421C2A5C
+
+[init]
+	defaultBranch = main
+
+[fetch]
+	prune = true
+
+[pull]
+	ff = only
+	rebase = true
+
+[push]
+	default = current
+	autoSetupRemote = true
+
+[commit]
+	gpgsign = true
+
+[core]
+	pager = delta
+	fsmonitor = true
+
+[delta]
+	true-color = always
+	navigate = true  # use n and N to move between diff sections
+	line-numbers = true
+	side-by-side = true
+	# syntax-theme = Catppuccin Macchiato
+	# dark = true      # or light = true, or omit for auto-detection
+	syntax-theme = Visual Studio Dark+
+    # line backgrounds (20% overlay)
+    minus-style = syntax "#4b1818"
+    plus-style  = syntax "#373d29"
+    # changed-word backgrounds (overlay stacked twice)
+    minus-emph-style = syntax "#6f1313"
+    plus-emph-style  = syntax "#4b5632"
+    # gutter
+    line-numbers-minus-style = "#f14c4c"
+    line-numbers-plus-style  = "#89d185"
+    line-numbers-zero-style  = "#6e7681"
+    line-numbers-left-format  = "{nm:>4} "
+    line-numbers-right-format = "{np:>4} │ "
+    # file / hunk headers
+    file-style = bold "#cccccc"
+    file-decoration-style = "#6e7681" ul
+	hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#6e7681" ul
+
+[diff]
+	algorithm = histogram
+	colorMoved = default
+
+[merge]
+	conflictstyle = zdiff3
+
+# [rerere]
+	# enabled = true
+
+# [rebase]
+	# autosquash = true # so I can `git commit --fixup` freely and never have to stash manually before pulling.
+	# autostash = true
+
+[interactive]
+	diffFilter = delta --color-only
+
+[color]
+	ui = auto
+
+[tag]
+	gpgsign = true
+
+[gpg]
+	program = /opt/homebrew/bin/gpg
+
+# [filter "lfs"]
+# 	clean = git-lfs clean -- %f
+# 	smudge = git-lfs smudge -- %f
+# 	process = git-lfs filter-process
+# 	required = true
+
+[alias]
+	recent = !git for-each-ref --sort=committerdate --format='%(committerdate:relative) %(refname:short)' refs/heads/ | tail -10
+	lg = log --oneline --graph --decorate --all -20
+	uncommit = reset --soft HEAD~1
+	amend = commit --amend --no-edit
+	wip = !git add -A && git commit -m 'wip'
+	pr = !gh pr create
+	prs = !gh pr list
+	co = checkout
+	sw = switch
+	sync = !git fetch origin && git rebase origin/main
+

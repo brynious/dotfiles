@@ -59,6 +59,11 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
-    "home/.zshrc": 436
+    "home/.config": 448,
+    "home/.config/ghostty": 509,
+    "home/.config/helix": 509,
+    "home/Library": 448,
+    "home/Library/Application Support": 448,
+    "home/Library/Application Support/lazygit": 509
   }
 }
