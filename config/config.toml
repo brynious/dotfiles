@@ -6,7 +6,6 @@ builtin = "history-watch"
 
 [bootstrap.packages]
 "brew:zsh-syntax-highlighting" = "latest"
-"brew:spaceship" = "latest"
 "apt:zsh" = "latest"
 
 [bootstrap.user]
@@ -22,7 +21,7 @@ ripgrep = "latest"
 node = "latest"
 fzf = "latest"
 yazi = "latest"
-tokei = "latest"
+tokei = { version = "latest", os = ["macos"] }
 bat = "latest"
 delta = "latest"
 lazygit = "latest"
