@@ -70,3 +70,6 @@ spaceship::prompt() {
   print -rn -- $'%{\e]133;A\e\\%}'
   _spaceship_prompt_orig "$@"
 }
+# >>> mise:activate >>> managed by mise — do not edit between markers
+eval "$(mise activate zsh)"
+# <<< mise:activate <<<
