@@ -6,7 +6,7 @@ builtin = "history-watch"
 
 [bootstrap.packages]
 "brew:zsh-syntax-highlighting" = "latest"
-"apt:zsh" = { os = "linux" }
+"apt:zsh" = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
@@ -27,6 +27,7 @@ delta = "latest"
 lazygit = "latest"
 yq = "latest"
 jq = "latest"
+tmux = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
