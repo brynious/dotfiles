@@ -71,7 +71,8 @@ spaceship::prompt() {
 }
 
 # >>> mise:activate >>> managed by mise — do not edit between markers
-eval "$(mise activate zsh)"
+# eval "$(mise activate zsh)"
+eval "$($HOME/.local/bin/mise activate zsh)"
 # <<< mise:activate <<<
 
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
