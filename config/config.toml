@@ -5,7 +5,6 @@ zsh = true
 builtin = "history-watch"
 
 [bootstrap.packages]
-"brew:zsh-syntax-highlighting" = "latest"
 "apt:zsh" = "latest"
 
 [bootstrap.user]
@@ -13,6 +12,7 @@ login_shell = "zsh"
 
 [bootstrap.repos]
 "~/.zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git" }
+"~/.zsh/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git" }
 
 [tools]
 gh = "latest"
