@@ -73,4 +73,4 @@ spaceship::prompt() {
 eval "$(mise activate zsh)"
 # <<< mise:activate <<<
 
-source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
