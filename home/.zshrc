@@ -44,7 +44,6 @@ compinit -C
 
 source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
-source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # spaceship
 export SPACESHIP_PROMPT_ORDER=(
@@ -73,3 +72,5 @@ spaceship::prompt() {
 # >>> mise:activate >>> managed by mise — do not edit between markers
 eval "$(mise activate zsh)"
 # <<< mise:activate <<<
+
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
