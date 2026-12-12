@@ -54,6 +54,7 @@ export SPACESHIP_DIR_TRUNC=3
 export SPACESHIP_GIT_STATUS_STASHED=""
 export SPACESHIP_EXEC_TIME_ELAPSED=3
 # source "$HOME/.zsh/spaceship/spaceship.zsh" 2>/dev/null
+source "$HOME/.zsh/spaceship/spaceship.zsh"
 # OSC 133 semantic prompt marks, used by tmux previous/next-prompt
 # (copy mode C-p / C-n). A = prompt start, C = command output start.
 # spaceship::prompt is wrapped so the A mark is re-emitted on every redraw;
