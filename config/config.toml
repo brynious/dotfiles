@@ -12,6 +12,7 @@ login_shell = "zsh"
 
 [bootstrap.repos]
 "~/.zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git" }
+"~/.zsh/spaceship" = { url = "https://github.com/spaceship-prompt/spaceship-prompt.git" }
 "~/.zsh/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git" }
 
 [tools]
