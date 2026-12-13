@@ -6,7 +6,7 @@ scope = "source.astro"
 injection-regex = "astro"
 file-types = ["astro"]
 roots = ["package.json", "astro.config.mjs"]
-formatter = { command = "dprint", args = ["fmt", "--stdin", "astro"] }
+formatter = { command = "prettier", args = [".", "--write"] }
 
 [[language]]
 name = "json"
