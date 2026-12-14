@@ -33,7 +33,7 @@
 	line-numbers = true
 	side-by-side = true
 	# syntax-theme = Catppuccin Macchiato
-	# dark = true      # or light = true, or omit for auto-detection
+	dark = true
 	syntax-theme = Visual Studio Dark+
     # line backgrounds (20% overlay)
     minus-style = syntax "#4b1818"
@@ -96,4 +96,3 @@
 	co = checkout
 	sw = switch
 	sync = !git fetch origin && git rebase origin/main
-
