@@ -30,6 +30,7 @@ yq = "latest"
 jq = "latest"
 tmux = "latest"
 tealdeer = "latest"
+lazydocker = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
