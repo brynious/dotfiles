@@ -10,5 +10,6 @@ keybind = performable:ctrl+c=copy_to_clipboard
 keybind = performable:ctrl+v=paste_from_clipboard
 
 copy-on-select = clipboard
-cursor-style = block
+cursor-style = underline
 cursor-style-blink = false
+shell-integration-features = no-cursor
