@@ -2,9 +2,10 @@ echo "Bryn. You are confident. You are loved. You will be heard."
 
 # yazi — alias to 'y' & exiting w/ 'q' changes directory
 function y() {
-	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	local tmp cwd
+	tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
 	command yazi "$@" --cwd-file="$tmp"
-	IFS= read -r -d '' cwd < "$tmp"
+	IFS= read -r -d '' cwd <"$tmp"
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
 	command rm -f -- "$tmp"
 }
@@ -13,8 +14,8 @@ function y() {
 HISTFILE=~/.zsh_history
 HISTSIZE=50000
 SAVEHIST=50000
-setopt SHARE_HISTORY      # share history across open shells
-setopt HIST_IGNORE_SPACE  # commands starting with a space are not saved
+setopt SHARE_HISTORY     # share history across open shells
+setopt HIST_IGNORE_SPACE # commands starting with a space are not saved
 
 # edit current command in default editor
 autoload -Uz edit-command-line
@@ -32,9 +33,9 @@ eval "$($HOME/.local/bin/mise activate zsh)"
 # <<< mise:activate <<<
 
 # functions
-mkcd () { mkdir -p "$1" && cd "$1"; }
-cdl () { cd "$1" && ls -la; }
-most_used () {
+mkcd() { mkdir -p "$1" && cd "$1"; }
+cdl() { cd "$1" && ls -la; }
+most_used() {
 	fc -ln 1 | awk '{a[$1]++} END {for (i in a) print a[i], i}' | sort -rn | head
 }
 
@@ -48,29 +49,29 @@ source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # spaceship
 SPACESHIP_PROMPT_ORDER=(
-  dir git ruby golang rust node java docker venv exec_time line_sep jobs char
+	dir git ruby golang rust node java docker venv exec_time line_sep jobs char
 )
 SPACESHIP_CHAR_SUFFIX=""
 SPACESHIP_DIR_TRUNC=3
 SPACESHIP_GIT_STATUS_STASHED=""
 SPACESHIP_EXEC_TIME_ELAPSED=3
 if [[ -r $HOME/.zsh/spaceship/spaceship.zsh ]]; then
-source "$HOME/.zsh/spaceship/spaceship.zsh"
-# OSC 133 semantic prompt marks, used by tmux previous/next-prompt
-# (copy mode C-p / C-n). A = prompt start, C = command output start.
-# spaceship::prompt is wrapped so the A mark is re-emitted on every redraw;
-# spaceship's async reset-prompt clears the line and erases a mark printed once in precmd.
-# Must be after spaceship.zsh sourced.
-autoload -Uz add-zsh-hook
-_osc133_prompt_start() { print -n '\e]133;A\e\\' }   # before prompt is drawn
-_osc133_output_start() { print -n '\e]133;C\e\\' }   # after Enter, before output
-# add-zsh-hook precmd  _osc133_prompt_start
-add-zsh-hook preexec _osc133_output_start
-functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
-spaceship::prompt() {
-  print -rn -- $'%{\e]133;A\e\\%}'
-  _spaceship_prompt_orig "$@"
-}
+	source "$HOME/.zsh/spaceship/spaceship.zsh"
+	# OSC 133 semantic prompt marks, used by tmux previous/next-prompt
+	# (copy mode C-p / C-n). A = prompt start, C = command output start.
+	# spaceship::prompt is wrapped so the A mark is re-emitted on every redraw;
+	# spaceship's async reset-prompt clears the line and erases a mark printed once in precmd.
+	# Must be after spaceship.zsh sourced.
+	autoload -Uz add-zsh-hook
+	_osc133_prompt_start() { print -n '\e]133;A\e\\'; } # before prompt is drawn
+	_osc133_output_start() { print -n '\e]133;C\e\\'; } # after Enter, before output
+	add-zsh-hook preexec _osc133_output_start
+	functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
+	spaceship::prompt() {
+		print -rn -- $'%{\e]133;A\e\\%}'
+		_spaceship_prompt_orig "$@"
+	}
 fi
 
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
