@@ -51,10 +51,10 @@ source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 SPACESHIP_PROMPT_ORDER=(
   dir git ruby golang rust node java docker venv exec_time line_sep jobs char
 )
-export SPACESHIP_CHAR_SUFFIX=""
-export SPACESHIP_DIR_TRUNC=3
-export SPACESHIP_GIT_STATUS_STASHED=""
-export SPACESHIP_EXEC_TIME_ELAPSED=3
+SPACESHIP_CHAR_SUFFIX=""
+SPACESHIP_DIR_TRUNC=3
+SPACESHIP_GIT_STATUS_STASHED=""
+SPACESHIP_EXEC_TIME_ELAPSED=3
 source "$HOME/.zsh/spaceship/spaceship.zsh" 2>/dev/null
 # OSC 133 semantic prompt marks, used by tmux previous/next-prompt
 # (copy mode C-p / C-n). A = prompt start, C = command output start.
