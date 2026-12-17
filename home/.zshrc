@@ -30,11 +30,6 @@ y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
 	command rm -f -- "$tmp"
 }
-mkcd() { mkdir -p -- "$1" && cd -- "$1"; }
-cdl() { cd -- "$1" && ls -la; }
-most_used() {
-	fc -ln 1 | awk '{a[$1]++} END {for (i in a) print a[i], i}' | sort -rn | head
-}
 
 # completion (full rebuild at most once per day)
 autoload -Uz compinit
@@ -74,4 +69,3 @@ fi
 
 # must be last
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
