@@ -28,7 +28,9 @@ export EDITOR="hx"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
 
-eval "$(~/.local/bin/mise activate zsh)"
+# >>> mise:activate >>> managed by mise — do not edit between markers
+eval "$($HOME/.local/bin/mise activate zsh)"
+# <<< mise:activate <<<
 
 # functions
 mkcd () { mkdir -p "$1" && cd "$1"; }
@@ -46,7 +48,7 @@ source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # spaceship
-export SPACESHIP_PROMPT_ORDER=(
+SPACESHIP_PROMPT_ORDER=(
   dir git ruby golang rust node java docker venv exec_time line_sep jobs char
 )
 export SPACESHIP_CHAR_SUFFIX=""
@@ -62,16 +64,12 @@ source "$HOME/.zsh/spaceship/spaceship.zsh" 2>/dev/null
 autoload -Uz add-zsh-hook
 _osc133_prompt_start() { print -n '\e]133;A\e\\' }   # before prompt is drawn
 _osc133_output_start() { print -n '\e]133;C\e\\' }   # after Enter, before output
-add-zsh-hook precmd  _osc133_prompt_start
+# add-zsh-hook precmd  _osc133_prompt_start
 add-zsh-hook preexec _osc133_output_start
 functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
 spaceship::prompt() {
   print -rn -- $'%{\e]133;A\e\\%}'
   _spaceship_prompt_orig "$@"
 }
-
-# >>> mise:activate >>> managed by mise — do not edit between markers
-eval "$($HOME/.local/bin/mise activate zsh)"
-# <<< mise:activate <<<
 
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
