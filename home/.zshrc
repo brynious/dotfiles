@@ -54,6 +54,7 @@ SPACESHIP_CHAR_SUFFIX=""
 SPACESHIP_DIR_TRUNC=3
 SPACESHIP_GIT_STATUS_STASHED=""
 SPACESHIP_EXEC_TIME_ELAPSED=3
+if [[ -r $HOME/.zsh/spaceship/spaceship.zsh ]]; then
 source "$HOME/.zsh/spaceship/spaceship.zsh"
 # OSC 133 semantic prompt marks, used by tmux previous/next-prompt
 # (copy mode C-p / C-n). A = prompt start, C = command output start.
@@ -70,5 +71,6 @@ spaceship::prompt() {
   print -rn -- $'%{\e]133;A\e\\%}'
   _spaceship_prompt_orig "$@"
 }
+fi
 
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
