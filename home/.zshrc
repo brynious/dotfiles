@@ -1,5 +1,3 @@
-zmodload zsh/zprof
-
 echo "Bryn. You are confident. You are loved. You will be heard."
 
 # >>> mise:activate >>> managed by mise — do not edit between markers
@@ -22,7 +20,6 @@ zle -N edit-command-line
 bindkey '^x^e' edit-command-line
 bindkey '^xe' edit-command-line
 
-# functions
 # yazi: 'y' to launch; quitting with 'q' changes directory
 y() {
 	local tmp cwd
@@ -76,5 +73,3 @@ fi
 
 # must be last
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
-zprof
