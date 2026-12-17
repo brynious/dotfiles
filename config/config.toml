@@ -41,6 +41,7 @@ lazydocker = "latest"
 "~/.gitconfig" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
+"~/.zprofile" = { mode = "track" }
 "~/Library/Application Support/lazygit/config.yml" = { mode = "track" }
 
 [settings.self_update]
