@@ -33,11 +33,13 @@ y() {
 
 # completion (full rebuild at most once per day)
 autoload -Uz compinit
-if [[ -n ${ZDOTDIR:-$HOME}/.zcompdump(#qN.mh+24) ]]; then
+_zcd_stale=(${ZDOTDIR:-$HOME}/.zcompdump(N.mh+24))
+if (( $#_zcd_stale )); then
 	compinit
 else
 	compinit -C
 fi
+unset _zcd_stale
 
 source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
