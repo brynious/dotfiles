@@ -1,7 +1,7 @@
 echo "Bryn. You are confident. You are loved. You will be heard."
 
 # >>> mise:activate >>> managed by mise — do not edit between markers
-eval "$($HOME/.local/bin/mise activate zsh)"
+eval "$(mise activate zsh)"
 # <<< mise:activate <<<
 
 # history
