@@ -31,6 +31,8 @@ jq = "latest"
 tmux = "latest"
 tealdeer = "latest"
 lazydocker = "latest"
+lnav = "latest"
+"aqua:bensadeh/tailspin" = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
