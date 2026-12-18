@@ -14,7 +14,7 @@ setopt HIST_IGNORE_ALL_DUPS # drop older duplicate entries
 setopt HIST_REDUCE_BLANKS
 setopt HIST_VERIFY
 
-# edit current command in $EDITOR
+# edit current command in default editor
 autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey '^x^e' edit-command-line
@@ -39,9 +39,6 @@ else
 	compinit -C
 fi
 unset _zcd_stale
-
-# autoload -Uz compinit
-# compinit
 
 source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
@@ -71,5 +68,17 @@ if [[ -r $HOME/.zsh/spaceship/spaceship.zsh ]]; then
 	}
 fi
 
-# must be last
+# FERGUS STUFF START
+
+alias pull="~/scripts/fergus-linear-script.sh"
+
+# # aws cli completion (bash-style, must come after compinit)
+# autoload -Uz bashcompinit && bashcompinit
+# (( $+commands[aws_completer] )) && complete -C "${commands[aws_completer]}" aws
+
+# # aws login stuff
+# adev() { source assume admin_permission_dev-548407304677 -d 8h "$@"; }
+
+# FERGUS STUFF END
+
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
