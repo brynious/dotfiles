@@ -33,6 +33,7 @@ tealdeer = "latest"
 lazydocker = "latest"
 lnav = "latest"
 "aqua:bensadeh/tailspin" = "latest"
+"npm:vscode-langservers-extracted" = "4.10.0"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
