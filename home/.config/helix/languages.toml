@@ -28,3 +28,10 @@ Spaces = false
 [[language]]
 name = "yaml"
 formatter = { command = "dprint", args = ["fmt", "--stdin", "yaml"] }
+
+[language-server.vscode-json-language-server.config]
+provideFormatter = true
+json = { validate = { enable = true }, schemas = [
+  { fileMatch = ["tsconfig.json", "tsconfig.*.json", "tsconfig-*.json", "jsconfig.json"], url = "https://json.schemastore.org/tsconfig.json" },
+  { fileMatch = ["package.json"], url = "https://json.schemastore.org/package.json" },
+] }
