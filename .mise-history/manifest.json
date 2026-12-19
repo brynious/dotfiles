@@ -56,6 +56,20 @@
       "variants": []
     },
     {
+      "path": "home/Library/Application Support/lazydocker/config.yml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "macos"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/Library/Application Support/lazygit/config.yml",
       "autosave": true,
       "encrypt": false,

@@ -42,8 +42,9 @@ lnav = "latest"
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
-"~/.zshrc" = { mode = "track" }
 "~/.zprofile" = { mode = "track" }
+"~/.zshrc" = { mode = "track" }
+"~/Library/Application Support/lazydocker/config.yml" = { mode = "track", variants = [{ os = "macos" }] }
 "~/Library/Application Support/lazygit/config.yml" = { mode = "track", os = ["macos"]  }
 
 [settings.self_update]
