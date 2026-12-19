@@ -24,3 +24,7 @@ dialect = "British"
 [language-server.harper-ls.config.harper-ls.linters]
 ExpandConfiguration = false
 Spaces = false
+
+[[language]]
+name = "yaml"
+formatter = { command = "dprint", args = ["fmt", "--stdin", "yaml"] }
