@@ -25,6 +25,7 @@ dialect = "British"
 [language-server.harper-ls.config.harper-ls.linters]
 ExpandConfiguration = false
 Spaces = false
+OxfordComma = false
 
 [[language]]
 name = "yaml"
