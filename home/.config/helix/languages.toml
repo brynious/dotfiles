@@ -6,7 +6,7 @@ formatter = { command = "dprint", args = ["fmt", "--stdin", "json"] }
 name = "markdown"
 comment-tokens = ["-", "+", "*", "- [ ]", ">", "1."]
 # text-width = 80
-# soft-wrap = { enable = true, wrap-at-text-width = true }
+soft-wrap = { enable = true, wrap-at-text-width = true }
 language-servers = [ "markdown-oxide", "marksman", "harper-ls" ]
 indent = { tab-width = 4, unit = "\t" }
 formatter = { command = "dprint", args = ["fmt", "--stdin", "md"] }
