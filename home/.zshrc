@@ -70,7 +70,7 @@ fi
 
 # FERGUS STUFF START
 
-alias pull="~/scripts/fergus-linear-script.sh"
+# alias pull="~/scripts/fergus-linear-script.sh"
 
 # # aws cli completion (bash-style, must come after compinit)
 # autoload -Uz bashcompinit && bashcompinit
