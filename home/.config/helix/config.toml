@@ -39,7 +39,6 @@ A-k = '@X"zdk"zP' # Move line down
 A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
 
-
 [keys.insert]
 "A-minus" = "@–"
 "A-_" = "@—"
