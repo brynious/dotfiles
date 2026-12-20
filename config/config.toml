@@ -34,6 +34,7 @@ lazydocker = "latest"
 lnav = "latest"
 "aqua:bensadeh/tailspin" = "latest"
 "npm:vscode-langservers-extracted" = "4.10.0"
+starship = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
