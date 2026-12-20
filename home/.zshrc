@@ -44,42 +44,42 @@ source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 
 # starship
-# if (( $+commands[starship] )); then
-# 	eval "$(starship init zsh)"
-
-# 	# OSC 133 semantic prompt marks for tmux previous/next-prompt.
-# 	# A (prompt start): prepended to PROMPT, re-emitted on every redraw.
-# 	# C (output start): emitted after Enter, before command output.
-# 	autoload -Uz add-zsh-hook
-# 	_osc133_output_start() { print -n '\e]133;C\e\\'; }
-# 	add-zsh-hook preexec _osc133_output_start
-# 	PROMPT=$'%{\e]133;A\e\\%}'"$PROMPT"
-# fi
-
-# spaceship
-SPACESHIP_PROMPT_ORDER=(
-	dir git ruby golang rust node java docker venv exec_time line_sep jobs char
-)
-SPACESHIP_CHAR_SUFFIX=""
-SPACESHIP_DIR_TRUNC=3
-SPACESHIP_GIT_STATUS_STASHED=""
-SPACESHIP_EXEC_TIME_ELAPSED=3
-
-if [[ -r $HOME/.zsh/spaceship/spaceship.zsh ]]; then
-	source "$HOME/.zsh/spaceship/spaceship.zsh"
+if (( $+commands[starship] )); then
+	eval "$(starship init zsh)"
 
 	# OSC 133 semantic prompt marks for tmux previous/next-prompt.
-	# A (prompt start) is emitted inside the prompt so it survives async redraws.
-	# C (output start) is emitted after Enter, before command output.
+	# A (prompt start): prepended to PROMPT, re-emitted on every redraw.
+	# C (output start): emitted after Enter, before command output.
 	autoload -Uz add-zsh-hook
 	_osc133_output_start() { print -n '\e]133;C\e\\'; }
 	add-zsh-hook preexec _osc133_output_start
-	functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
-	spaceship::prompt() {
-		print -rn -- $'%{\e]133;A\e\\%}'
-		_spaceship_prompt_orig "$@"
-	}
+	PROMPT=$'%{\e]133;A\e\\%}'"$PROMPT"
 fi
+
+# spaceship
+# SPACESHIP_PROMPT_ORDER=(
+# 	dir git ruby golang rust node java docker venv exec_time line_sep jobs char
+# )
+# SPACESHIP_CHAR_SUFFIX=""
+# SPACESHIP_DIR_TRUNC=3
+# SPACESHIP_GIT_STATUS_STASHED=""
+# SPACESHIP_EXEC_TIME_ELAPSED=3
+
+# if [[ -r $HOME/.zsh/spaceship/spaceship.zsh ]]; then
+# 	source "$HOME/.zsh/spaceship/spaceship.zsh"
+
+# 	# OSC 133 semantic prompt marks for tmux previous/next-prompt.
+# 	# A (prompt start) is emitted inside the prompt so it survives async redraws.
+# 	# C (output start) is emitted after Enter, before command output.
+# 	autoload -Uz add-zsh-hook
+# 	_osc133_output_start() { print -n '\e]133;C\e\\'; }
+# 	add-zsh-hook preexec _osc133_output_start
+# 	functions[_spaceship_prompt_orig]=$functions[spaceship::prompt]
+# 	spaceship::prompt() {
+# 		print -rn -- $'%{\e]133;A\e\\%}'
+# 		_spaceship_prompt_orig "$@"
+# 	}
+# fi
 
 # FERGUS STUFF START
 
