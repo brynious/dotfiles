@@ -48,7 +48,7 @@ starship = "latest"
 "~/.zprofile" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
 "~/Library/Application Support/lazydocker/config.yml" = { mode = "track", variants = [{ os = "macos" }] }
-"~/Library/Application Support/lazygit/config.yml" = { mode = "track", os = ["macos"]  }
+"~/Library/Application Support/lazygit/config.yml" = { mode = "track", variants = [{ os = "macos" }] }
 
 [settings.self_update]
 auto = true
