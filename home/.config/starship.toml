@@ -1,0 +1,56 @@
+# ~/.config/starship.toml — equivalent of the spaceship settings
+# directory truncation_length already defaults to 3
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Explicit order (equivalent of SPACESHIP_PROMPT_ORDER)
+format = """
+$directory\
+$git_branch\
+$git_status\
+$ruby\
+$golang\
+$rust\
+$nodejs\
+$java\
+${custom.docker}\
+$python\
+$cmd_duration\
+$line_break\
+$jobs\
+$character"""
+
+# SPACESHIP_DIR_TRUNC=3 (spaceship also truncates to repo root by default)
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+# SPACESHIP_GIT_STATUS_STASHED=""
+[git_status]
+stashed = ""
+
+# spaceship `venv`: show only when a virtualenv is active, name only, no version
+[python]
+format = 'via [$symbol($virtualenv )]($style)'
+detect_extensions = []
+detect_files = []
+detect_folders = []
+
+# SPACESHIP_EXEC_TIME_ELAPSED=3
+[cmd_duration]
+min_time = 3_000
+
+# Spaceship-style arrow. Starship's default format "$symbol " keeps one space,
+# matching spaceship 4.x where the space lives in SPACESHIP_CHAR_SYMBOL ("➜ ").
+# For no space at all, add: format = "$symbol"
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[➜](bold red)"
+
+# spaceship `docker` (Docker version when a Docker/compose file is present)
+[custom.docker]
+detect_files = ["Dockerfile", "compose.yml", "compose.yaml", "docker-compose.yml", "docker-compose.yaml"]
+command = "docker version -f '{{.Server.Version}}' 2>/dev/null"
+symbol = "🐳 "
+style = "bold cyan"
+format = "via [$symbol$output]($style) "

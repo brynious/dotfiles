@@ -41,6 +41,7 @@ starship = "latest"
 "~/.config/helix/config.toml" = { mode = "track" }
 "~/.config/helix/languages.toml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
+"~/.config/starship.toml" = { mode = "track" }
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
