@@ -42,3 +42,24 @@ json = { validate = { enable = true }, schemas = [
 command = "vscode-eslint-language-server"
 args = ["--stdio"]
 required-root-patterns = ["eslint.config.*"]
+
+[language-server.eslint.config]
+validate = "on"
+run = "onType"
+quiet = false
+onIgnoredFiles = "off"
+rulesCustomizations = []
+nodePath = ""
+format = false
+experimental = {}
+problems = { shortenToSingleLine = false }
+workingDirectory = { mode = "auto" }
+codeActionOnSave = { enable = false, mode = "all" }
+
+[language-server.eslint.config.codeAction]
+disableRuleComment = { enable = true, location = "separateLine" }
+showDocumentation = { enable = true }
+
+[[language]]
+name = "typescript"
+language-servers = ["typescript-language-server", "eslint"]
