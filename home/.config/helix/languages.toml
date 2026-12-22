@@ -37,3 +37,8 @@ json = { validate = { enable = true }, schemas = [
   { fileMatch = ["tsconfig.json", "tsconfig.*.json", "tsconfig-*.json", "jsconfig.json"], url = "https://json.schemastore.org/tsconfig.json" },
   { fileMatch = ["package.json"], url = "https://json.schemastore.org/package.json" },
 ] }
+
+[language-server.eslint]
+command = "vscode-eslint-language-server"
+args = ["--stdio"]
+required-root-patterns = ["eslint.config.*"]
