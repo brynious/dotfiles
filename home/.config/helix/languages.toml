@@ -17,16 +17,6 @@ auto-format = false
 name = "toml"
 formatter = { command = "dprint", args = ["fmt", "--stdin", "toml"] }
 
-[language-server.harper-ls.config.harper-ls]
-command = "harper-ls"
-args = ["--stdio"]
-dialect = "British"
-
-[language-server.harper-ls.config.harper-ls.linters]
-ExpandConfiguration = false
-Spaces = false
-OxfordComma = false
-
 [[language]]
 name = "yaml"
 formatter = { command = "dprint", args = ["fmt", "--stdin", "yaml"] }
