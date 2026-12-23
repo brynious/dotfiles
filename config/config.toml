@@ -32,7 +32,7 @@ tealdeer = "latest"
 lazydocker = "latest"
 lnav = "latest"
 "aqua:bensadeh/tailspin" = "latest"
-"npm:vscode-langservers-extracted" = "4.8.0"
+"npm:vscode-langservers-extracted" = "4.10.0"
 starship = "latest"
 
 [dotfiles]
