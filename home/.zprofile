@@ -4,6 +4,8 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 
+export PATH="$HOME/.local/bin:$PATH"
+
 # >>> mise:activate >>> managed by mise — do not edit between markers
 eval "$(mise activate zsh --shims)"
 # <<< mise:activate <<<
