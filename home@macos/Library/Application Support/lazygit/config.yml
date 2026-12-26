@@ -3,6 +3,7 @@ git:
     - command: delta --dark --paging=never
 gui:
   sidePanelWidth: 0.2
+  expandFocusedSidePanel: true
   theme:
     activeBorderColor: ["#007acc", bold]
     inactiveBorderColor: ["#6e7681"]
