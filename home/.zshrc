@@ -30,6 +30,10 @@ y() {
 	command rm -f -- "$tmp"
 }
 
+hxm() {
+	HELIX_RUNTIME="$HOME/Documents/GitHub/helix/runtime" "$HOME/Documents/Github/helix/target/release/hx" "$@";
+}
+
 # completion (full rebuild at most once per day)
 autoload -Uz compinit
 _zcd_stale=(${ZDOTDIR:-$HOME}/.zcompdump(N.mh+24))
