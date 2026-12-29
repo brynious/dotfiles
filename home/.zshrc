@@ -1,4 +1,4 @@
-# zmodload zsh/zprof
+zmodload zsh/zprof
 
 echo "Bryn. You are confident. You are loved. You will be heard."
 
@@ -102,4 +102,4 @@ fi
 
 source ~/.zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-# zprof
+zprof
