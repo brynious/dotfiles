@@ -7,8 +7,8 @@ gui:
   expandedSidePanelWeight: 16
   expandFocusedSidePanel: true
   wrapLinesInDiffView: false
-  theme:
-    activeBorderColor: ["#007acc", bold]
-    inactiveBorderColor: ["#6e7681"]
-    selectedLineBgColor: ["#264f78"]
-    optionsTextColor: ["#569cd6"]
+  # theme:
+  #   activeBorderColor: ["#007acc", bold]
+  #   inactiveBorderColor: ["#6e7681"]
+  #   selectedLineBgColor: ["#264f78"]
+  #   optionsTextColor: ["#569cd6"]
