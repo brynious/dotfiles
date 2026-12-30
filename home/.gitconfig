@@ -32,6 +32,8 @@
 	navigate = true  # use n and N to move between diff sections
 	line-numbers = true
 	side-by-side = true
+	wrap-max-lines = 0
+	max-line-length = 0
 	# syntax-theme = Catppuccin Macchiato
 	dark = true
 	syntax-theme = Visual Studio Dark+
