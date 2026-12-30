@@ -4,7 +4,7 @@ git:
 gui:
   sidePanelWidth: 0.2
   shrinkSidePanelsToContent: true
-  expandedSidePanelWeight: 50
+  expandedSidePanelWeight: 16
   expandFocusedSidePanel: true
   theme:
     activeBorderColor: ["#007acc", bold]
