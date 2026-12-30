@@ -1,9 +1,6 @@
 git:
   diffRenderers:
-    - name: side-by-side
-      command: delta --dark --paging=never --wrap-max-lines=0 --width=400
-    - name: unified
-      command: delta --dark --paging=never --side-by-side=false
+    - command: delta --dark --paging=never
 
 gui:
   sidePanelWidth: 0.2
