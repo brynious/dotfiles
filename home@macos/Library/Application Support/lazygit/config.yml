@@ -7,7 +7,6 @@ gui:
   shrinkSidePanelsToContent: true
   expandedSidePanelWeight: 20
   expandFocusedSidePanel: true
-  wrapLinesInDiffView: false
   theme:
     activeBorderColor: ["#007acc", bold]
     inactiveBorderColor: ["#6e7681"]
