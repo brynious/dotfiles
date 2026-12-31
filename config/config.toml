@@ -47,6 +47,7 @@ sd = "latest"
 "~/.config/starship.toml" = { mode = "track" }
 "~/.config/yazi/init.lua" = {}
 "~/.config/yazi/package.toml" = {}
+"~/.config/yazi/yazi.toml" = {}
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
