@@ -45,6 +45,7 @@ sd = "latest"
 "~/.config/helix/languages.toml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
 "~/.config/starship.toml" = { mode = "track" }
+"~/.config/yazi/package.toml" = {}
 "~/.dprint.json" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.tmux.conf" = { mode = "track" }
