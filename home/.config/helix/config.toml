@@ -35,7 +35,7 @@ s = [
 [keys.normal.ret]
 s = [
   ":write-all",
-  ":sh tmux popup -xC -yC -w90%% -h90%% -E scooter",
+  ":insert-output scooterhx %{selection} >/dev/tty",
   ":redraw",
   ":reload-all",
 ]
