@@ -36,6 +36,16 @@ hxm() {
 	HELIX_RUNTIME="$HOME/Documents/GitHub/helix/runtime" "$HOME/Documents/Github/helix/target/release/hx" "$@";
 }
 
+# Allow Ctrl-z to toggle between suspend and resume https://github.com/helix-editor/helix/wiki/Recipes
+function Resume {
+  fg
+  zle push-input
+  BUFFER=""
+  zle accept-line
+}
+zle -N Resume
+bindkey "^Z" Resume
+
 # completion (full rebuild at most once per day)
 autoload -Uz compinit
 _zcd_stale=(${ZDOTDIR:-$HOME}/.zcompdump(N.mh+24))
