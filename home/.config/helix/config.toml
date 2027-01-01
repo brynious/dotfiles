@@ -9,6 +9,13 @@ J = "goto_previous_buffer"
 K = "goto_next_buffer"
 C-h = "jump_view_left"
 C-l = "jump_view_right"
+C-r = [
+  ":write-all",
+  ":redraw",
+  ":reload-all",
+]
+A-j = '@X"zd"zp' # Move line up
+A-k = '@X"zdk"zP' # Move line down
 # https://github.com/helix-editor/helix/wiki/Recipes
 C-g = [
   ":write-all",
@@ -16,14 +23,12 @@ C-g = [
   ":redraw",
   ":reload-all",
 ]
-C-r = [
-    ":write-all",
-    ":insert-output scooter --no-stdin >/dev/tty",
-    ":redraw",
-    ":reload-all"
+C-t = [
+  ":write-all",
+  ":insert-output scooter --no-stdin >/dev/tty",
+  ":redraw",
+  ":reload-all",
 ]
-A-j = '@X"zd"zp' # Move line up
-A-k = '@X"zdk"zP' # Move line down
 
 [keys.normal.space]
 e = [
