@@ -16,12 +16,6 @@ C-r = [
 ]
 A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
-C-r = [
-  ":write-all",
-  ":insert-output scooter --no-stdin >/dev/tty",
-  ":redraw",
-  ":reload-all",
-]
 # https://github.com/helix-editor/helix/wiki/Recipes
 C-g = [
   ":write-all",
