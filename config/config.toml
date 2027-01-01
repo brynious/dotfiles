@@ -38,6 +38,7 @@ lnav = "latest"
 "npm:vscode-langservers-extracted" = "4.10.0"
 starship = "latest"
 sd = "latest"
+scooter = "latest"
 
 [dotfiles]
 "~/.config/ghostty/config" = { mode = "track" }
