@@ -17,11 +17,10 @@ C-g = [
   ":reload-all",
 ]
 C-r = [
-  ":write-all",
-  ":insert-output scooter --no-stdin >/dev/tty",
-  ":config-reload",
-  ":redraw",
-  ":reload-all",
+    ":write-all",
+    ":insert-output scooter --no-stdin >/dev/tty",
+    ":redraw",
+    ":reload-all"
 ]
 A-j = '@X"zd"zp' # Move line up
 A-k = '@X"zdk"zP' # Move line down
