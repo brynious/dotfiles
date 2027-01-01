@@ -25,13 +25,6 @@ C-g = [
   ":reload-all",
 ]
 
-[keys.select.ret]
-s = [
-  ":write-all",
-  ":insert-output tmux popup -xC -yC -w90%% -h90%% -E scooterhx '%{selection}'",
-  ":redraw",
-  ":reload-all",
-]
 [keys.normal.ret]
 s = [
   ":write-all",
@@ -39,12 +32,13 @@ s = [
   ":redraw",
   ":reload-all",
 ]
-# s = [
-#   ":write-all",
-#   ":insert-output scooter --no-stdin >/dev/tty",
-#   ":redraw",
-#   ":reload-all",
-# ]
+[keys.select.ret]
+s = [
+  ":write-all",
+  ":insert-output tmux popup -xC -yC -w90%% -h90%% -E scooterhx '%{selection}'",
+  ":redraw",
+  ":reload-all",
+]
 
 [keys.normal.space]
 e = [
