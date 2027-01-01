@@ -27,6 +27,8 @@ C-g = [
 
 [keys.select.ret]
 s = ":sh tmux popup -xC -yC -w90%% -h90%% -E scooter"
+[keys.normal.ret]
+s = ":sh tmux popup -xC -yC -w90%% -h90%% -E scooter"
 # s = [
 #   ":write-all",
 #   ":insert-output scooter --no-stdin >/dev/tty",
