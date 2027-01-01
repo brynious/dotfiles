@@ -28,7 +28,7 @@ C-g = [
 [keys.select.ret]
 s = [
   ":write-all",
-  ":sh scooterhx ${selection} tmux popup -xC -yC -w90%% -h90%% -E scooter",
+  ":insert-output tmux popup -xC -yC -w90%% -h90%% -E scooterhx '%{selection}'",
   ":redraw",
   ":reload-all",
 ]
