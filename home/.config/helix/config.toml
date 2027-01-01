@@ -11,6 +11,7 @@ C-h = "jump_view_left"
 C-l = "jump_view_right"
 C-r = [
   ":write-all",
+  ":config-reload",
   ":redraw",
   ":reload-all",
 ]
@@ -25,12 +26,13 @@ C-g = [
 ]
 
 [keys.normal.ret]
-s = [
-  ":write-all",
-  ":insert-output scooter --no-stdin >/dev/tty",
-  ":redraw",
-  ":reload-all",
-]
+s = ":sh tmux popup -xC -yC -w90%% -h90%% -E scooter"
+# s = [
+#   ":write-all",
+#   ":insert-output scooter --no-stdin >/dev/tty",
+#   ":redraw",
+#   ":reload-all",
+# ]
 
 [keys.normal.space]
 e = [
