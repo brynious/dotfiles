@@ -23,7 +23,9 @@ C-g = [
   ":redraw",
   ":reload-all",
 ]
-C-t = [
+
+[keys.normal.ret]
+s = [
   ":write-all",
   ":insert-output scooter --no-stdin >/dev/tty",
   ":redraw",
