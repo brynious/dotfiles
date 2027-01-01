@@ -25,7 +25,7 @@ C-g = [
   ":reload-all",
 ]
 
-[keys.normal.ret]
+[keys.select.ret]
 s = ":sh tmux popup -xC -yC -w90%% -h90%% -E scooter"
 # s = [
 #   ":write-all",
