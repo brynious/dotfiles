@@ -1,7 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 command_timeout = 600
-add_newline = false
 
 [directory]
 truncation_length = 3
@@ -10,9 +9,7 @@ truncate_to_repo = true
 [cmd_duration]
 min_time = 3_000
 
-# Spaceship-style arrow. Starship's default format "$symbol " keeps one space,
-# matching spaceship 4.x where the space lives in SPACESHIP_CHAR_SYMBOL ("➜ ").
-# For no space at all, add: format = "$symbol"
-# [character]
-# success_symbol = "[➜](bold green)"
-# error_symbol = "[➜](bold red)"
+# Spaceship-style arrow
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[➜](bold red)"
