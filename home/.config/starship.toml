@@ -9,7 +9,6 @@ truncate_to_repo = true
 [cmd_duration]
 min_time = 3_000
 
-# Spaceship-style arrow
-[character]
-success_symbol = "[➜](bold green)"
-error_symbol = "[➜](bold red)"
+# [character]
+# success_symbol = "[➜](bold green)"
+# error_symbol = "[➜](bold red)"
