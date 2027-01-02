@@ -4,9 +4,6 @@ theme = "catppuccin_mocha"
 bufferline = "always"
 auto-pairs = false
 
-[editor.inline-diagnostics]
-cursor-line = "warning"
-
 [keys.normal]
 J = "goto_previous_buffer"
 K = "goto_next_buffer"
