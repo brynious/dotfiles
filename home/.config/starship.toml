@@ -1,7 +1,5 @@
-# ~/.config/starship.toml — equivalent of the spaceship settings
-# directory truncation_length already defaults to 3
-
 "$schema" = 'https://starship.rs/config-schema.json'
+min_time = 600
 
 # Explicit order (equivalent of SPACESHIP_PROMPT_ORDER)
 format = """
@@ -38,7 +36,6 @@ detect_folders = []
 
 # SPACESHIP_EXEC_TIME_ELAPSED=3
 [cmd_duration]
-min_time = 3_000
 
 # Spaceship-style arrow. Starship's default format "$symbol " keeps one space,
 # matching spaceship 4.x where the space lives in SPACESHIP_CHAR_SYMBOL ("➜ ").
