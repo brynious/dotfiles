@@ -25,6 +25,8 @@ C-g = [
   ":reload-all",
 ]
 
+# https://github.com/helix-editor/helix/wiki/Recipes#project-wide-search-and-replace-with-scooter
+# https://github.com/thomasschafer/scooter#helix
 [keys.normal.ret]
 s = [
   ":write-all",
