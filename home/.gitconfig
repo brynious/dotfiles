@@ -32,9 +32,7 @@
 	navigate = true  # use n and N to move between diff sections
 	line-numbers = true
 	side-by-side = true
-	# syntax-theme = Catppuccin Macchiato
 	dark = true
-	syntax-theme = Visual Studio Dark+
     # line backgrounds (20% overlay)
     minus-style = syntax "#4b1818"
     plus-style  = syntax "#373d29"
